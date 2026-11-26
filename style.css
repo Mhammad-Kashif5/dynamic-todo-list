@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+.to-do-list {
+    width: 400px;
+    min-height: 300px;
+    border: 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+#item::placeholder {
+    color: red;
+    font-style: italic;
+}
+
+#itemBtn,
+#item,
+#clearBtn {
+    padding: 10px 15px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+#itemBtn {
+    background-color: green;
+    color: white;
+    font-size: 16px;
+}
+
+#itemBtn:hover {
+    background-color: rgb(14, 113, 14);
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+    width: 100%;
+    padding: 15px;
+    margin: 10px auto;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(226, 216, 216);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    background-color: lightgreen;
+}
+
+.completed:hover {
+    text-decoration: line-through;
+}
+
+#clearBtn {
+    font-size: 16px;
+    background-color: red;
+    width: 200px;
+    margin: 10px auto;
+    display: block;
+    color: white;
+}
+
+#clearBtn:hover {
+    cursor: pointer;
+    background-color: rgb(205, 39, 39);
+}
+
+#itemCounter {
+    width: 100px;
+    margin: 15px auto;
+    background-color: purple;
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
